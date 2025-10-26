@@ -1,0 +1,188 @@
+========================================
+THÔNG TIN GITHUB DỰ ÁN
+========================================
+
+Tên dự án: Hệ thống Quản lý Cửa hàng Trái cây
+Project Name: Fruit Shop Management System
+
+Sinh viên: Nguyễn Thị Luật
+MSSV: 2212412
+Môn học: Mẫu Thiết kế (Design Patterns)
+
+========================================
+GITHUB REPOSITORY
+========================================
+
+Repository URL: https://github.com/[username]/QuanLyCuaHangTraiCay
+(Cập nhật URL sau khi tạo repository)
+
+Branch chính: main
+
+========================================
+HƯỚNG DẪN CLONE DỰ ÁN
+========================================
+
+1. Clone repository:
+   git clone https://github.com/[username]/QuanLyCuaHangTraiCay.git
+
+2. Di chuyển vào thư mục dự án:
+   cd QuanLyCuaHangTraiCay
+
+3. Tải SQLite JDBC Driver:
+   - Tải file sqlite-jdbc-3.42.0.0.jar
+   - Từ: https://github.com/xerial/sqlite-jdbc/releases
+   - Đặt vào thư mục lib/
+
+4. Biên dịch và chạy:
+   cd Executable
+   run.bat
+
+========================================
+CẤU TRÚC COMMIT
+========================================
+
+Commit 1: Initial project structure
+- Tạo cấu trúc thư mục dự án
+- Thêm .gitignore
+
+Commit 2: Add database schema
+- Thêm schema.sql
+- Thêm init_data.sql
+
+Commit 3: Implement models
+- Tạo các class: Product, Customer, Staff, Order, OrderDetail
+
+Commit 4: Implement Singleton pattern
+- Tạo DatabaseManager với Singleton pattern
+
+Commit 5: Implement Decorator pattern
+- Tạo LoggingDecorator
+- Tạo ValidationDecorator
+
+Commit 6: Add services layer
+- Tạo ProductService
+- Tạo CustomerService
+- Tạo OrderService
+
+Commit 7: Implement GUI
+- Tạo MainFrame với Java Swing
+- Tạo các panel quản lý
+
+Commit 8: Add executable scripts
+- Thêm run.bat
+- Thêm BUILD.md
+
+Commit 9: Add documentation
+- Thêm README.md
+- Thêm GitHub_Info.txt
+- Thêm báo cáo Word
+
+Commit 10: Final release
+- Hoàn thiện dự án
+- Cập nhật tài liệu
+
+========================================
+.GITIGNORE
+========================================
+
+# Compiled class files
+*.class
+bin/
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Database files
+*.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+========================================
+GIT COMMANDS THƯỜNG DÙNG
+========================================
+
+# Xem trạng thái
+git status
+
+# Thêm file vào staging
+git add .
+
+# Commit với message
+git commit -m "Your commit message"
+
+# Push lên GitHub
+git push origin main
+
+# Pull từ GitHub
+git pull origin main
+
+# Xem lịch sử commit
+git log --oneline
+
+# Tạo branch mới
+git checkout -b feature-name
+
+# Merge branch
+git merge feature-name
+
+========================================
+ISSUES & FEATURES
+========================================
+
+Issues cần giải quyết:
+- [ ] Hoàn thiện chức năng tạo đơn hàng
+- [ ] Thêm validation cho input
+- [ ] Thêm unit tests
+- [ ] Tối ưu performance
+
+Features trong tương lai:
+- [ ] Xuất báo cáo PDF
+- [ ] Thêm biểu đồ thống kê
+- [ ] Backup/Restore database
+- [ ] Multi-user support
+- [ ] Quản lý nhân viên nâng cao
+
+========================================
+COLLABORATORS
+========================================
+
+Owner: Nguyễn Thị Luật (2212412)
+
+========================================
+LICENSE
+========================================
+
+Dự án học tập - Môn Mẫu Thiết kế
+© 2025 Nguyễn Thị Luật
+
+========================================
+LIÊN HỆ
+========================================
+
+Email: 2212412@dlu.edu.vn
+GitHub: NguyenLuat2909
+
+========================================
+CẬP NHẬT LẦN CUỐI
+========================================
+
+Ngày: 26/10/2025
+Version: 1.0.0
+Status: Hoàn thành
+
+========================================
